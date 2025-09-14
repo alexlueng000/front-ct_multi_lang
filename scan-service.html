@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh" data-page="scan-service">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="keywords" content="">
+  <meta name="author" content="">
+  <meta name="robots" content="">
+  <meta name="description" content="SCANCO Micro CT 扫描检测服务">
+  <meta property="og:title" content="SCANCO Micro CT 扫描检测服务">
+  <meta property="og:description" content="SCANCO Micro CT 扫描检测服务">
+  <meta property="og:image" content="https://industry.dexignzone.com/xhtml/social-image.png">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+  <title data-i18n="meta.title">弗劳恩科服-CT扫描检测服务</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--[if lt IE 9]>
+    <script src="js/html5shiv.min.js"></script>
+    <script src="js/respond.min.js"></script>
+  <![endif]-->
+
+  <link rel="stylesheet" type="text/css" href="css/plugins.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link class="skin" rel="stylesheet" type="text/css" href="css/skin/skin-8.css">
+  <link rel="stylesheet" type="text/css" href="css/templete.css">
+
+  <style>
+    #category-list li {
+      cursor: pointer;
+      border-left: 3px solid transparent;
+      transition: all 0.3s ease;
+    }
+    #category-list li.active {
+      font-weight: bold;
+      color: var(--color-primary);
+      border-left: 3px solid var(--color-primary);
+      background-color: #f9f9f9;
+    }
+    #category-list li.active::before {
+      background: var(--color-primary);
+      color: #fff;
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    @import url('https://fonts.googleapis.com/css?family=Montserrat:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i|Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i|Playfair+Display:400,400i,700,700i,900,900i|Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i|Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i|Roboto+Condensed:300,300i,400,400i,700,700i|Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap');
+  </style>
+</head>
+<body id="bg">
+<div class="page-wraper">
+  <div id="loading-area"></div>
+
+  <!-- Header -->
+  <header class="site-header mo-left overlay header navstyle4">
+    <div class="sticky-header main-bar-wraper navbar-expand-lg">
+      <div class="main-bar clearfix ">
+        <div class="container clearfix">
+          <!-- logo -->
+          <div class="logo-header mostion logo-white">
+            <a href="index.html"><img src="images/ct_logo2.png" style="scale:1.8;" alt="logo"></a>
+          </div>
+
+          <!-- burger -->
+          <button class="navbar-toggler collapsed navicon justify-content-end" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+
+          <!-- nav -->
+          <div class="header-nav navbar-collapse collapse justify-content-end" id="navbarNavDropdown">
+            <div class="logo-header d-md-block d-lg-none">
+              <a href="index.html"><img src="images/logo-8.png" alt=""></a>
+            </div>
+            <ul class="nav navbar-nav">
+              <li class="active has-mega-menu homedemo">
+                <a href="index.html" data-i18n="nav.home">首页</a>
+              </li>
+              <li class="has-mega-menu">
+                <a href="scanco-ct.html" data-i18n="nav.menuProducts">SCANCO CT系列产品<i class="fas fa-chevron-down"></i></a>
+                <ul class="sub-menu">
+                  <li><a href="products/product1.html" data-i18n="nav.products.0">CTμCT45/90</a></li>
+                  <li><a href="products/product2.html" data-i18n="nav.products.1">CT μCT50/100/100 HE</a></li>
+                  <li><a href="products/product3.html" data-i18n="nav.products.2">vivaCT80</a></li>
+                  <li><a href="products/product4.html" data-i18n="nav.products.3">Xtreme CT II</a></li>
+                </ul>
+              </li>
+              <li><a href="scan-service.html" data-i18n="nav.scanService">SCANCO CT扫描检测服务</a></li>
+              <li>
+                <a href="about.html" data-i18n="nav.about">关于我们<i class="fas fa-chevron-down"></i></a>
+                <ul class="sub-menu">
+                  <li><a href="about.html" data-i18n="nav.companyIntro">公司简介</a></li>
+                  <li><a href="scanco.html" data-i18n="nav.scanco">SCANCO Medical AG</a></li>
+                </ul>
+              </li>
+              <li><a href="contact.html" data-i18n="nav.contact">联系我们</a></li>
+
+              <!-- 语言切换 -->
+              <li class="nav-item dropdown" style="padding-left:24px;">
+                <a class="dropdown-toggle" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="nav.langLabel">语言 / Language</a>
+                <ul class="dropdown-menu" aria-labelledby="langDropdown">
+                  <li><a class="dropdown-item" href="#" onclick="window.__setLang('zh');return false;">中文</a></li>
+                  <li><a class="dropdown-item" href="#" onclick="window.__setLang('en');return false;">English</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Header END -->
+
+  <!-- Content -->
+  <div class="page-content bg-white">
+    <!-- Banner -->
+    <div class="dlab-bnr-inr overlay-black-middle bg-pt" style="background-image:url(images/website-banner.jpg);">
+      <div class="container">
+        <div class="dlab-bnr-inr-entry">
+          <h1 class="text-white" data-i18n="banner.title">扫描检测服务</h1>
+        </div>
+      </div>
+    </div>
+    <!-- Banner END -->
+
+    <!-- Main -->
+    <div class="content-block">
+      <div class="section-full content-inner">
+        <div class="container">
+          <div class="row">
+            <!-- Left categories -->
+            <div class="col-lg-3 col-md-4 m-b30">
+              <ul class="list-star red list-box" id="category-list">
+                <li data-target="content-biomed" class="active" data-i18n="cats.biomed">生物医学</li>
+                <li data-target="content-clinical" data-i18n="cats.clinical">临床医学</li>
+                <li data-target="content-dental" data-i18n="cats.dental">牙科</li>
+                <li data-target="content-ortho" data-i18n="cats.ortho">骨科</li>
+                <li data-target="content-material" data-i18n="cats.material">材料学</li>
+                <li data-target="content-fiber" data-i18n="cats.fiber">纤维</li>
+                <li data-target="content-bio" data-i18n="cats.bio">生物学</li>
+                <li data-target="content-geology" data-i18n="cats.geology">地质学</li>
+                <li data-target="content-food" data-i18n="cats.food">食品</li>
+                <li data-target="content-industry" data-i18n="cats.industry">工业</li>
+              </ul>
+            </div>
+
+            <!-- Right content -->
+            <div class="col-xl-9 col-lg-8 col-md-7 m-b30">
+              <div class="tab-content">
+
+                <!-- 生物医学 -->
+                <div id="content-biomed" class="tab-pane active">
+                  <h4 data-i18n="biomed.title">生物医学</h4>
+                  <p data-i18n="biomed.desc">生物医学是 MicroCT 最主要应用的领域之一…</p>
+                  <div class="section-content box-sort-in m-b30 button-example">
+                    <div class="img-carousel-dots-nav owl-btn-4 owl-theme owl-carousel owl-btn-center-lr">
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-1-new.jpg" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-2.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-3.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-4.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-5.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-6.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-7-new.jpg" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="javascript:void(0);"><img src="../images/scan-service/bio/bio-8.png" alt=""></a></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 临床医学 -->
+                <div id="content-clinical" class="tab-pane">
+                  <h4 data-i18n="clinical.title">临床医学</h4>
+                  <p data-i18n="clinical.desc">临床医学借助 MicroCT 实现疾病机制的可视化研究…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/clinical/clinical-1.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/clinical/clinical-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/clinical/clinical-3.jpg" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/clinical/clinical-4.jpg" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 牙科 -->
+                <div id="content-dental" class="tab-pane">
+                  <h4 data-i18n="dental.title">牙科</h4>
+                  <p data-i18n="dental.desc">牙科领域聚焦硬组织微结构解析…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/dentistry/dentistry-1.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/dentistry/dentistry-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/dentistry/dentistry-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/dentistry/dentistry-4.png" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 骨科 -->
+                <div id="content-ortho" class="tab-pane">
+                  <h4 data-i18n="ortho.title">骨科</h4>
+                  <p data-i18n="ortho.desc">MicroCT 是骨微结构研究的金标准技术…</p>
+                  <div class="section-content box-sort-in m-b30 button-example">
+                    <div class="img-carousel-dots-nav owl-btn-4 owl-theme owl-carousel owl-btn-center-lr">
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="#"><img src="../images/scan-service/orthopedics/orthopedics-4.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="#"><img src="../images/scan-service/orthopedics/orthopedics-5.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="#"><img src="../images/scan-service/orthopedics/orthopedics-6.png" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="#"><img src="../images/scan-service/orthopedics/orthopedics-7.jpg" alt=""></a></div></div></div>
+                      <div class="item"><div class="ow-carousel-entry"><div class="ow-entry-media dlab-img-effect zoom-slow"><a href="#"><img src="../images/scan-service/orthopedics/orthopedics-8.jpg" alt=""></a></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 材料学 -->
+                <div id="content-material" class="tab-pane">
+                  <h4 data-i18n="material.title">材料学</h4>
+                  <p data-i18n="material.desc">材料科学依赖 MicroCT 进行无损深度表征…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/materials/materials-5.jpg" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/materials/materials-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/materials/materials-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/materials/materials-6.jpg" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 纤维 -->
+                <div id="content-fiber" class="tab-pane">
+                  <h4 data-i18n="fiber.title">纤维</h4>
+                  <p data-i18n="fiber.desc">纤维结构研究以 MicroCT 为核心手段…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/fiber/fiber-1.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/fiber/fiber-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/fiber/fiber-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/fiber/fiber-4.png" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 生物学 -->
+                <div id="content-bio" class="tab-pane">
+                  <h4 data-i18n="bio.title">生物学</h4>
+                  <p data-i18n="bio.desc">生物学应用聚焦生物体三维重构…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/biology/biology-9.jpg" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/biology/biology-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/biology/biology-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/biology/biology-4.png" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 地质学 -->
+                <div id="content-geology" class="tab-pane">
+                  <h4 data-i18n="geology.title">地质学</h4>
+                  <p data-i18n="geology.desc">地质研究通过 MicroCT 透视岩层奥秘…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/geology/geology-1.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/geology/geology-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/geology/geology-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/geology/geology-4.png" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 食品 -->
+                <div id="content-food" class="tab-pane">
+                  <h4 data-i18n="food.title">食品</h4>
+                  <p data-i18n="food.desc">食品工业应用聚焦微观质构分析…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/food/food-4.jpg" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/food/food-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/food/food-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/food/food-5.jpg" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 工业 -->
+                <div id="content-industry" class="tab-pane">
+                  <h4 data-i18n="industry.title">工业</h4>
+                  <p data-i18n="industry.desc">工业质检领域以 MicroCT 为核心工具…</p>
+                  <div class="section-content p-b0">
+                    <div class="row">
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/industry/industry-1.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/industry/industry-2.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/industry/industry-3.png" alt=""></div></div></div>
+                      <div class="col-lg-3 col-md-6 col-sm-6 m-b30"><div class="dlab-box img-content-style-1 fly-box"><div class="dlab-media dlab-img-overlay1 dlab-img-effect"><img src="../images/scan-service/industry/industry-4.jpg" alt=""></div></div></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div><!-- tab-content -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Our Services -->
+    </div>
+    <!-- contact area END -->
+  </div>
+  <!-- Content END-->
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <button class="scroltop fas fa-chevron-up"></button>
+</div>
+
+<!-- JS -->
+<script src="js/jquery.min.js"></script>
+<script src="plugins/wow/wow.js"></script>
+<script src="js/jquery.lazy.min.js"></script>
+<script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="plugins/bootstrap-touchspin/jquery.bootstrap-touchspin.js"></script>
+<script src="plugins/magnific-popup/magnific-popup.js"></script>
+<script src="plugins/counter/waypoints-min.js"></script>
+<script src="plugins/counter/counterup.min.js"></script>
+<script src="plugins/imagesloaded/imagesloaded.js"></script>
+<script src="plugins/masonry/masonry-3.1.4.js"></script>
+<script src="plugins/masonry/masonry.filter.js"></script>
+<script src="plugins/owl-carousel/owl.carousel.js"></script>
+<script src="plugins/lightgallery/js/lightgallery-all.min.js"></script>
+<script src="plugins/scroll/scrollbar.min.js"></script>
+<script src="js/custom.js"></script>
+<script src="js/dz.carousel.min.js"></script>
+<script src="plugins/countdown/jquery.countdown.js"></script>
+<script src="js/dz.ajax.js"></script>
+
+<script>
+  jQuery(function($){
+    'use strict';
+    $('.lazy').Lazy();
+
+    // 轮播基础初始化（若你的 dz.carousel 已处理可忽略）
+    $('.img-carousel-dots-nav.owl-carousel').each(function(){
+      $(this).owlCarousel({
+        loop:true, margin:10, dots:true, nav:true,
+        responsive:{0:{items:1},600:{items:2},992:{items:3}}
+      });
+    });
+  });
+</script>
+
+<script>
+  // 左侧类目切换
+  document.addEventListener("DOMContentLoaded", function () {
+    const listItems = document.querySelectorAll("#category-list li");
+    const tabPanes = document.querySelectorAll(".tab-pane");
+
+    listItems.forEach((item) => {
+      item.addEventListener("click", () => {
+        listItems.forEach((li) => li.classList.remove("active"));
+        tabPanes.forEach((pane) => pane.classList.remove("active"));
+        item.classList.add("active");
+        const targetId = item.getAttribute("data-target");
+        document.getElementById(targetId).classList.add("active");
+        // 更新 hash，便于分享直达
+        history.replaceState(null, '', '#' + targetId);
+      });
+    });
+
+    // URL hash 直达
+    const hash = window.location.hash;
+    if (hash) {
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.remove("active"));
+      const targetPane = document.querySelector(hash);
+      if (targetPane) {
+        targetPane.classList.add("active");
+        document.querySelectorAll("li[data-target]").forEach(li => {
+          li.classList.toggle('active', li.getAttribute("data-target") === hash.substring(1));
+        });
+      }
+    }
+  });
+</script>
+
+<!-- Footer 注入 -->
+<script>
+  const footer = document.getElementById('footer');
+  fetch('footer.html').then(r=>r.text()).then(html=>footer.innerHTML = html);
+</script>
+
+<!-- 简单的 i18n 运行时：与之前页面一致 -->
+<script>
+  (function(){
+    const PAGE_KEY = (document.documentElement.getAttribute('data-page') || 'scan-service');
+    const CONTENT_BASE = '/content/';
+    const storeKey = 'site_lang';
+    const getLang = () => localStorage.getItem(storeKey) || 'zh';
+    const setLang = (l) => { localStorage.setItem(storeKey, l); location.reload(); };
+    window.__setLang = setLang;
+
+    async function applyI18n(){
+      const lang = getLang();
+      try{
+        const res = await fetch(`${CONTENT_BASE}${PAGE_KEY}.${lang}.json?_=${Date.now()}`);
+        const dict = await res.json();
+
+        // 填充文本
+        document.querySelectorAll('[data-i18n]').forEach(node=>{
+          const key = node.getAttribute('data-i18n');
+          const val = key.split('.').reduce((o,k)=> (o||{})[k], dict);
+          if (val != null) node.textContent = val;
+        });
+        // 可选：如果需要富文本，使用 data-i18n-html
+        document.querySelectorAll('[data-i18n-html]').forEach(node=>{
+          const key = node.getAttribute('data-i18n-html');
+          const val = key.split('.').reduce((o,k)=> (o||{})[k], dict);
+          if (val != null) node.innerHTML = val;
+        });
+        // 动态设置 <title>
+        if (dict?.meta?.title) document.title = dict.meta.title;
+      }catch(e){ console.warn('i18n load failed', e); }
+    }
+    document.addEventListener('DOMContentLoaded', applyI18n);
+  })();
+</script>
+
+</body>
+</html>

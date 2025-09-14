@@ -1,0 +1,85 @@
+{
+    "meta": {
+      "title": "弗劳恩科服"
+    },
+    "nav": {
+      "home": "首页",
+      "menuProducts": "SCANCO CT系列产品",
+      "products": [
+        "CTμCT45/90",
+        "CT μCT50/100/100 HE",
+        "vivaCT80",
+        "Xtreme CT II"
+      ],
+      "scanService": "SCANCO CT扫描检测服务",
+      "about": "关于我们",
+      "companyIntro": "公司简介",
+      "scanco": "SCANCO Medical AG",
+      "contact": "联系我们",
+      "langLabel": "语言 / Language"
+    },
+    "hero": {
+      "subtitle": "见微知著 创新无界111",
+      "title": "SCANCO Micro CT\n中国服务中心",
+      "cta": "了解更多"
+    },
+    "about": {
+      "title": "关于弗劳恩科服",
+      "desc": "深圳市弗劳恩科技服务有限公司（简称“弗劳恩科服”）成立于2014年，始终深耕高端显微影像领域。10年来，作为瑞士 SCANCO MEDICAL AG 在大中华区（含港澳台及大陆地区）独家代理商，我们已构建起覆盖基础科研到临床转化的完整服务体系，累计装机量突破 70+ 台，市场占有率连续保持行业领先。",
+      "more": "了解更多"
+    },
+    "stats": {
+      "blurb": "全球超过70%的 MicroCT 应用文献采用了 SCANCO 的产品，发布论文超过 4000 篇。10年来，作为瑞士 SCANCO MEDICAL AG 在大中华区（含港澳台及大陆地区）独家代理商，我们打造了国内首个 SCANCO Micro CT 一站式精准三维成像服务平台，服务客户 500+，国内装机量 70+ 台。",
+      "global_installs": { "value": "600", "label": "全球装机量" },
+      "cn_installs": { "value": "70", "label": "国内装机量" },
+      "clients": { "value": "500", "label": "服务客户" },
+      "universities": { "value": "50", "label": "专业高校" }
+    },
+    "products": {
+      "title": "SCANCO Micro CT 系列产品",
+      "subtitle": "主要销售台式离体小动物显微 CT μCT45/90、柜式离体小动物显微 CT μCT50/100/100 HE、活体小动物显微 CT vivaCT80、高分辨率动物定量 CT Xtreme CT II",
+      "items": [
+        {
+          "title": "台式离体小动物显微\nCTμCT45/90",
+          "desc": "适用于离体样本的高分辨率微米级成像，支持多场景研究工作流。",
+          "link": "查看详情"
+        },
+        {
+          "title": "柜式离体小动物显微\nCTμCT50/100/100 HE",
+          "desc": "更大样本腔体与高能量射线配置，兼顾效率与成像质量。",
+          "link": "查看详情"
+        },
+        {
+          "title": "活体小动物显微CT\nvivaCT80",
+          "desc": "面向活体小动物的动态成像与纵向研究，辐射剂量可控。",
+          "link": "查看详情"
+        },
+        {
+          "title": "高分辨率动物定量CT\nXtreme CT II",
+          "desc": "临床与前临床高分辨率定量 CT，支持骨密度等多维度分析。",
+          "link": "查看详情"
+        }
+      ]
+    },
+    "scope": {
+      "title": "扫描服务范围",
+      "subtitle": "可应用于骨科、牙科、肿瘤科、生物医学、心血管科、材料学、地质学及古生物学等",
+      "items": [
+        "生物医学",
+        "临床医学",
+        "牙科",
+        "骨科",
+        "材料学",
+        "纤维",
+        "生物学",
+        "地质学",
+        "食品",
+        "工业"
+      ]
+    },
+    "customers": {
+      "title": "合作客户",
+      "subtitle": "精于微，不止于微——让每一微米的成像，驱动跨维度的创新"
+    }
+  }
+  

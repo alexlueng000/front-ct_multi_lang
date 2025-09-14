@@ -1,0 +1,68 @@
+{
+    "meta": { "title": "Front Science - CT Scanning Services" },
+    "nav": {
+      "home": "Home",
+      "menuProducts": "SCANCO CT Product Line",
+      "products": ["CT μCT45/90", "CT μCT50/100/100 HE", "vivaCT80", "Xtreme CT II"],
+      "scanService": "SCANCO CT Scanning Services",
+      "about": "About",
+      "companyIntro": "Company Profile",
+      "scanco": "SCANCO Medical AG",
+      "contact": "Contact Us",
+      "langLabel": "Language"
+    },
+    "banner": { "title": "Scanning Services" },
+    "cats": {
+      "biomed": "Biomedicine",
+      "clinical": "Clinical Medicine",
+      "dental": "Dentistry",
+      "ortho": "Orthopedics",
+      "material": "Materials Science",
+      "fiber": "Fibers",
+      "bio": "Biology",
+      "geology": "Geology",
+      "food": "Food",
+      "industry": "Industry"
+    },
+    "biomed": {
+      "title": "Biomedicine",
+      "desc": "MicroCT is pivotal in in-vivo microstructure studies. High-precision scans of small animal models quantify tumor angiogenesis, organ pathology, drug-carrier distribution, and gene-therapy effects on microcirculation and morphology—powering translational research with 3D data."
+    },
+    "clinical": {
+      "title": "Clinical Medicine",
+      "desc": "By scanning human tissue specimens, MicroCT reveals neovascular distribution, calcification patterns, post-stent integration, and microvascular lesions from chronic diseases—supporting personalized diagnosis with sub-millimeter structural evidence."
+    },
+    "dental": {
+      "title": "Dentistry",
+      "desc": "Analyze osseointegration, dentin micro-cracks, caries demineralization layers, and orthodontics-driven alveolar micro-porosity to guide restorative dentistry with 3D mechanics."
+    },
+    "ortho": {
+      "title": "Orthopedics",
+      "desc": "Quantify trabecular connectivity, cortical porosity, marrow microstructure, and mineral distribution to assess osteoporosis, fracture healing, osteoarthritis, osteonecrosis, and genetic impacts on bone biomechanics."
+    },
+    "material": {
+      "title": "Materials Science",
+      "desc": "Non-destructive characterization of foams and composites: porosity, fiber orientation, crack propagation, and interfacial integrity under thermal aging for failure analysis."
+    },
+    "fiber": {
+      "title": "Fibers",
+      "desc": "3D reconstruction of fiber networks in CFRP and bio-based composites: entanglement density, orientation distributions, and bundle slip under load—informing mechanical models."
+    },
+    "bio": {
+      "title": "Biology",
+      "desc": "Non-destructive 3D reconstruction of coral, insects, and seeds: symbiotic architectures, biomineralization patterns, graded bio-inspired structures, and adaptive changes under stress."
+    },
+    "geology": {
+      "title": "Geology",
+      "desc": "Quantify pore connectivity, fracture-network permeability, mineral phase distribution, and hydraulic fracturing effects on micro-flow pathways—supporting energy exploration."
+    },
+    "food": {
+      "title": "Food",
+      "desc": "Microscale texture analysis for baked and frozen products: bubble-size distributions, crystal network topology, shrinkage gradients, and process effects on brittleness/toughness."
+    },
+    "industry": {
+      "title": "Industry",
+      "desc": "Detect sub-micron shrinkage, lack-of-fusion defects, internal support residues, and fatigue-driven micro-cracks in castings and AM parts—ensuring reliability of critical components."
+    }
+  }
+  

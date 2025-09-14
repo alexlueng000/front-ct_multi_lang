@@ -1,0 +1,22 @@
+{
+    "meta": { "title": "弗劳恩科服 - SCANCO CT系列产品" },
+    "nav": {
+      "home": "首页",
+      "menuProducts": "SCANCO CT系列产品",
+      "products": ["CTμCT45/90", "CT μCT50/100/100 HE", "vivaCT80", "Xtreme CT II"],
+      "scanService": "SCANCO CT扫描检测服务",
+      "about": "关于我们",
+      "companyIntro": "公司简介",
+      "scanco": "SCANCO Medical AG",
+      "contact": "联系我们",
+      "langLabel": "语言 / Language"
+    },
+    "banner": { "title": "SCANCO CT系列产品" },
+    "cards": {
+      "uct45": { "title": "μCT45/90（离体）" },
+      "uct50": { "title": "μCT50/100/100 HE（离体）" },
+      "viva80": { "title": "vivaCT80（活体）" },
+      "xtreme2": { "title": "Xtreme CT II（临床/动物）" }
+    }
+  }
+  

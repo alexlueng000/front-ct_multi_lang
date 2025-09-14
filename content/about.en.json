@@ -1,0 +1,47 @@
+{
+    "meta": { "title": "Front Science - Company Profile" },
+    "nav": {
+      "home": "Home",
+      "menuProducts": "SCANCO CT Product Line",
+      "products": ["CT μCT45/90", "CT μCT50/100/100 HE", "vivaCT80", "Xtreme CT II"],
+      "scanService": "Scanning Services",
+      "about": "About",
+      "contact": "Contact Us",
+      "langLabel": "Language"
+    },
+    "aboutMenu": {
+      "companyIntro": "Company Profile",
+      "scanco": "SCANCO Medical AG"
+    },
+    "banner": { "title": "Company Profile" },
+    "sections": {
+      "intro": {
+        "title": "Company Profile",
+        "p1": "Shenzhen Front Science Technology Services Co., Ltd. (\"Front Science\") was founded in 2014 and has been dedicated to high-end microscopic imaging. As the exclusive distributor of SCANCO MEDICAL AG in Greater China (including Mainland, Hong Kong, Macao, and Taiwan), we have built a complete service system from basic research to clinical translation, with 70+ installations and a leading market share.",
+        "p2": "Leveraging an integrated ecosystem of universities, research institutes, and medical centers, we created China’s first one-stop precision 3D imaging service platform for SCANCO Micro CT, covering:",
+        "bullets": [
+          "End-to-end technical support: selection, installation & commissioning, and application training",
+          "Customized scanning & testing: micro- to sub-micron ultra-high-resolution imaging",
+          "Full life-cycle management: 24/7 rapid maintenance response"
+        ],
+        "p3": "Looking ahead, Front Science will continue to fulfill the mission of \"innovation powered by microscopic imaging\", build joint laboratories, and deepen collaborations with leading public and private organizations and universities—aiming to become the backbone of next-generation microscopic imaging infrastructure."
+      },
+      "values": {
+        "title": "Core Values",
+        "p": "Excellence in the micro, beyond the micro — every micron of imaging drives cross-dimensional innovation."
+      },
+      "mission": {
+        "title": "Mission",
+        "p": "Boundless R&D, customer first."
+      },
+      "slogan": {
+        "title": "Slogan",
+        "p": "Microscopic imaging drives innovation."
+      },
+      "vision": {
+        "title": "Vision",
+        "p": "To become the leader of microscopic-imaging infrastructure."
+      }
+    }
+  }
+  
